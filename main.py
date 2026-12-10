@@ -1,8 +1,8 @@
 import os,bisect
 f,=os.listdir('/input')
-o=''
-for m in[*open('/input/'+f)][2::2]:
+s=''
+for l in[*open('/input/'+f)][2::2]:
  a=[]
- for x in map(int,m.split()):a[(p:=bisect.bisect_left(a,x)):p+1]=x,
- o+=f'{len(a)}\n'
-open('/output/'+f[:-2]+'out','w').write(o)
+ for x in map(int,l.split()):a[(p:=bisect.bisect_left(a,x)):p+1]=x,
+ s+=f'{len(a)}\n'
+open('/output/'+f[:-2]+'out','w').write(s)
