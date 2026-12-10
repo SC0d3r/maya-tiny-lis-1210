@@ -1,5 +1,5 @@
 import os,bisect
-[f]=os.listdir('/input')
+f,=os.listdir('/input')
 o=''
 for m in[*open('/input/'+f)][2::2]:
  a=[]
